@@ -59,5 +59,9 @@ UNO Q 側には `python3`、`Pillow`、`ffmpeg`、Noto Sans CJK フォントが�
 - インデックス：`index.csv`（`frame,sequence,cam_ts_ns,utc_ns,arrival_utc_ns,slot,file`）
 - 計測：`data/measurements.csv`（`utc_ns,ch1..ch8`）、`data/channels.csv`
 
+## ライセンス
+
+[MIT License](LICENSE)
+
 ---
 このリポジトリは別の開発用リポジトリから GitHub Actions で自動同期しています。
